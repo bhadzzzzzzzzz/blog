@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Flame & Fork Restaurant</title>
+
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #fff8f0;
+        margin: 0;
+        padding: 0;
+      }
+
+      header {
+        text-align: center;
+        background-color: #8b0000;
+        color: white;
+        padding: 20px;
+      }
+
+      #header-img {
+        width: 150px;
+        border-radius: 50%;
+      }
+
+      nav h2 {
+        display: inline;
+        margin: 0 15px;
+      }
+
+      main {
+        padding: 20px;
+      }
+
+      article {
+        background: #ffffff;
+        padding: 15px;
+        margin-bottom: 15px;
+        border-radius: 10px;
+      }
+
+      img.menu-img {
+        width: 150px;
+        display: block;
+        margin-bottom: 10px;
+      }
+
+      form {
+        background: #fff;
+        padding: 20px;
+        border-radius: 10px;
+      }
+
+      footer {
+        text-align: center;
+        background-color: #8b0000;
+        color: white;
+        padding: 10px;
+        margin-top: 20px;
+      }
+    </style>
+  </head>
+  <body>
+
+    <!-- Header -->
+    <header>
+      <img 
+        id="header-img" 
+        src="https://via.placeholder.com/150" 
+        alt="Restaurant logo"
+      />
+      <h1>Flame & Fork Restaurant</h1>
+
+      <nav>
+        <h2><a href="#menu">Menu</a></h2>
+        <h2><a href="#order-form">Place Your Order</a></h2>
+      </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+      <!-- Menu Section -->
+      <section id="menu">
+        <h2>Menu</h2>
+
+        <article>
+          <img 
+            class="menu-img" 
+            src="https://iowagirleats.com/perfect-grilled-steak-with-herb-butter/" 
+            alt="Grilled Steak"
+          />
+          <h3>Grilled Steak</h3>
+          <p>Juicy flame-grilled beef steak served with herb butter. <i>₱450</i></p>
+        </article>
+
+        <article>
+          <img 
+            class="menu-img" 
+            src="https://via.placeholder.com/150" 
+            alt="Creamy Carbonara"
+          />
+          <h3>Creamy Carbonara</h3>
+          <p>Classic pasta with creamy sauce, bacon, and parmesan cheese. <i>₱280</i></p>
+        </article>
+
+        <article>
+          <img 
+            class="menu-img" 
+            src="https://via.placeholder.com/150" 
+            alt="Chocolate Lava Cake"
+          />
+          <h3>Chocolate Lava Cake</h3>
+          <p>Warm chocolate cake with a rich molten center. <i>₱180</i></p>
+        </article>
+      </section>
+
+      <!-- Order Form Section -->
+      <section id="order-form">
+        <h2>Place Your Order</h2>
+
+        <form>
+          <!-- Quantity Inputs -->
+          <label for="steak">Grilled Steak (qty):</label><br />
+          <input type="number" id="steak" name="steak" min="0"><br /><br />
+
+          <label for="carbonara">Creamy Carbonara (qty):</label><br />
+          <input type="number" id="carbonara" name="carbonara" min="0"><br /><br />
+
+          <label for="lava-cake">Chocolate Lava Cake (qty):</label><br />
+          <input type="number" id="lava-cake" name="lava_cake" min="0"><br /><br />
+
+          <!-- Add-ons (Checkbox) -->
+          <p><b>Add-ons:</b></p>
+          <input type="checkbox" id="extra-cheese" name="addons">
+          <label for="extra-cheese">Extra Cheese (+₱30)</label><br />
+
+          <input type="checkbox" id="extra-sauce" name="addons">
+          <label for="extra-sauce">Extra Sauce (+₱20)</label><br /><br />
+
+          <!-- Side (Radio buttons) -->
+          <p><b>Choose a side:</b></p>
+          <input type="radio" id="fries" name="side">
+          <label for="fries">Fries</label><br />
+
+          <input type="radio" id="salad" name="side">
+          <label for="salad">Salad</label><br /><br />
+
+          <!-- Textarea -->
+          <label for="requests">Special Requests:</label><br />
+          <textarea 
+            id="requests" 
+            name="requests" 
+            rows="4" 
+            cols="30"
+            placeholder="Type any special instructions here..."
+          ></textarea><br /><br />
+
+          <!-- Submit Button -->
+          <input type="submit" value="Go To Checkout">
+        </form>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <p>Made with love by Mark</p>
+    </footer>
+
+  </body>
+</html>
